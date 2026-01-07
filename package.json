@@ -1,0 +1,12 @@
+{
+  "name": "ajs-node",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "ajs": "git+https://github.com/Katok222/ajs.git"
+  }
+}
